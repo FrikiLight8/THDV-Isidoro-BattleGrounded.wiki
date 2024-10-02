@@ -6,15 +6,15 @@ v.0.1.2
 
 v.0.1.1
 > Mechanics
-Added Wallrun and Walljump
+1. Added Wallrun and Walljump
 
 > Scenario
-Added Tutorial Level
+1. Added Tutorial Level
 
 v.0.1.0
 
 > Player
-Added Player Controller (Movement, Dash, Cámera, Jump)
+1. Added Player Controller (Movement, Dash, Cámera, Jump)
 
 > Scenario
-Added Level 1
+1. Added Level 1
