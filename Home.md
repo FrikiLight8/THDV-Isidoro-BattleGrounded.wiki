@@ -1,22 +1,46 @@
-Welcome to the THDV-Isidoro-BattleGrounded wiki!
 ChangeLog
 
+v0.4.3
+
+> Escenario
+1. Modificado Nivel Cilíndrico
+2. Añadido Teletransporte de nivel tutorial al nivel cilíndrico
+
+v0.4.2
+> Player
+1. Corrección en el WallJump
+
+> Escenario
+1. Modificado Nivel Cilíndrico
+
+
+v0.4.2
+> Player
+1. Corrección en el Roll
+
+> Escenario
+1. Modificado Nivel Tutorial
+2. Agregado Nivel Cilíndrico
+
+v0.3.1
+> Player
+1. Cambios a la cámara
+
+> Escenario
+1. Modificado Nivel Tutorial
+
+v0.3.0
+> Escenario
+1. Añadido Nivel Tutorial
 
 v.0.2.0
-> Scenario
-Added Cilindric Level
-
-v.0.1.1
-> Mechanics
-1. Added Wallrun and Walljump
-
-> Scenario
-1. Added Tutorial Level
+> Mecánicas
+1. Añadido WallRun y WallJump
 
 v.0.1.0
 
-> Player
-1. Added Player Controller (Movement, Dash, Cámera, Jump)
+> Jugador
+1. Añadido Jugador (Movimiento, Roll, cámara)
 
-> Scenario
-1. Added Level 1
+> Escenario
+1. Añadido Nivel de base
