@@ -1,7 +1,7 @@
 # **ChangeLog**
 
 # **v.0.2.0**
-##  Jugador
+###  Jugador
 > * Se cambia el input del Slide (LShift a LCTRL)
 ## Nivel
 > * Se crean el Tutorial y la Testroom
