@@ -9,10 +9,10 @@
 # v.0.1.2
 1.UI - Se añade HUD para trackear la velocidad del jugador
 2.Jugador - Se cambio el sistema de movilidad (Salto, Wallrun/WallJump, y Slide)
-1.     *Se elimina el Roll
-1.     *Se cambia la cámara de Tercera persona a Primera Persona
-1. 3.Niveles - Se agrega sistema de físicas a los objetos del entorno
-1. 4.Coleccionables - Se agrega un Coleccionable que al agarrarlo, aumenta temporalmente la velocidad del jugador (3s), una vez agarrado no reaparece
+3.Se elimina el Roll
+4.Se cambia la cámara de Tercera persona a Primera Persona
+5.Niveles - Se agrega sistema de físicas a los objetos del entorno
+6.Coleccionables - Se agrega un Coleccionable que al agarrarlo, aumenta temporalmente la velocidad del jugador (3s), una vez agarrado no reaparece
 
 # v.0.1.1
 1. Menú de Pausa Añadido
