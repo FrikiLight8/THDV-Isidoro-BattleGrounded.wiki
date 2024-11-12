@@ -1,6 +1,6 @@
-# ChangeLog
+**# ChangeLog**
 
-# v.0.2.0
+**# v.0.2.0**
 ##  Jugador
 > * Se cambia el input del Slide (LShift a LCTRL)
 ## Nivel
@@ -9,7 +9,7 @@
 > * El Coleccionable ahora reaparece tras cierto tiempo de haberlo agarrado (10s)
 
 
-# v.0.1.2
+**# v.0.1.2**
 ## UI
 > * Se añade HUD para trackear la velocidad del jugador
 ## Jugador
@@ -22,10 +22,10 @@
 ## Coleccionables
 > * Se agrega un Coleccionable que al agarrarlo, aumenta temporalmente la velocidad del jugador (3s), una vez agarrado no reaparece
 
-# v.0.1.1
+**# v.0.1.1**
 1. Menú de Pausa Añadido
 
-# v.0.1.0
+**# v.0.1.0**
 
 ## Jugador
 > * Añadido Jugador (Movimiento, Roll, cámara)
