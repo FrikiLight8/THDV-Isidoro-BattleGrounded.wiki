@@ -1,9 +1,12 @@
 # ChangeLog
 
 # v.0.2.0
-1.Jugador - Se cambia el input del Slide (LShift a LCTRL)
-2.Nivel - Se crean el Tutorial y la Testroom
-3.Coleccionables - El Coleccionable ahora reaparece tras cierto tiempo de haberlo agarrado (10s)
+##  Jugador
+> * Se cambia el input del Slide (LShift a LCTRL)
+## Nivel
+> * Se crean el Tutorial y la Testroom
+## Coleccionables
+> * El Coleccionable ahora reaparece tras cierto tiempo de haberlo agarrado (10s)
 
 
 # v.0.1.2
@@ -25,11 +28,11 @@
 # v.0.1.0
 
 ## Jugador
-1. Añadido Jugador (Movimiento, Roll, cámara)
-2. Añadido WallRun y WallJump
+> * Añadido Jugador (Movimiento, Roll, cámara)
+> * Añadido WallRun y WallJump
 
 ## Escenario
-1. Añadido Nivel Tutorial (Blocking)
-2. Agregado Nivel Cilíndrico (Blocking)
-3. Añadido Sistema de Teletransportes
-4. Añadido Teletransporte de Nivel tutorial y Spawn del Nivel Cilíndrico 
+> * Añadido Nivel Tutorial (Blocking)
+> * Agregado Nivel Cilíndrico (Blocking)
+> * Añadido Sistema de Teletransportes
+> * Añadido Teletransporte de Nivel tutorial y Spawn del Nivel Cilíndrico 
