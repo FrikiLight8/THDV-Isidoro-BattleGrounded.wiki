@@ -13,6 +13,7 @@
 > * Se cambio el sistema de movilidad (Salto, Wallrun/WallJump, y Slide)
 > * Se elimina el Roll
 > * Se cambia la cámara de Tercera persona a Primera Persona
+> * Se añade sistema de físicas al jugador
 ## Niveles 
 > * Se agrega sistema de físicas a los objetos del entorno
 ## Coleccionables
